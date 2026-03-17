@@ -1,0 +1,14 @@
+﻿# Build folders
+**/bin/
+**/obj/
+**/Debug/
+**/Release/
+
+# VS Code files
+.vscode/
+
+# System files
+*.user
+*.suo
+*.swp
+.DS_Store
